@@ -3,8 +3,11 @@ updates: 1
 team:
   - id: github-201043270
     name: tuifeiv
-    role: 项目管理者
+    role: 项目管理者/游戏策划
     githubUsername: tuifeiv
+    links:
+      - label: 个人作品网站链接
+        url: https://www.arktouhou.dpdns.org/
   - name: 方姚
     role: ui/视觉设计
     githubUsername: megg-ops
