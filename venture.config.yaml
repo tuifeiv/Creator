@@ -5,3 +5,11 @@ team:
     name: tuifeiv
     role: 项目管理者
     githubUsername: tuifeiv
+  - name: 方姚
+    role: ui/视觉设计
+    githubUsername: megg-ops
+    avatarUrl: https://pub.mini-tools.uk/30-day/49757420-62f1-4924-8ec0-1a06f0fb33a1.jpg
+    links:
+      - label: Github主页
+        url: https://github.com/megg-ops
+    id: 381a7d86-adf7-4389-8988-9302f9697b66
