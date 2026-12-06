@@ -16,3 +16,7 @@ team:
       - label: Github主页
         url: https://github.com/megg-ops
     id: 381a7d86-adf7-4389-8988-9302f9697b66
+  - name: 赵玉胤
+    role: 建模技术开发
+    githubUsername: yuchaozhao838-cyber
+    id: 21a08363-7f99-4529-9121-480d4f883eb1
